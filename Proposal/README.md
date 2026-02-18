@@ -37,7 +37,7 @@ To complete this project successfully, I will refine my understanding of 2D phys
 
 ---
 
-# One-Page Game Design Primer  
+# Game Design Primer  
 
 ## High Concept
 
