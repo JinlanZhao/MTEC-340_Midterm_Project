@@ -6,7 +6,7 @@ public class PipeMover : MonoBehaviour
 
     void Update()
     {
-        if (GameManager.instance.IsGameOver())
+        if (GameManager.instance != null && GameManager.instance.IsGameOver())
             return;
 
         if (transform.position.x < -15f)
